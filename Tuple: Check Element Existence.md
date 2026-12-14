@@ -10,8 +10,31 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+```
+x = ('a', 'n', 'b', 5, 8, 10)
 
+print('n' in x)
+print(8 in x)
+```
 ## Output
-
+```
+True
+True
+```
 ## Result
+### **Python Program**
+
+```
+x = ('a', 'n', 'b', 5, 8, 10)print('n' in x)print(8 in x)
+```
+
+### **Output**
+
+```
+True
+True
+```
+
+### **Result**
+
+The element `'n'` and the integer `8` are both present in the given tuple.
